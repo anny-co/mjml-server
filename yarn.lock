@@ -12,7 +12,7 @@ __metadata:
     dotenv: "npm:^17.4.2"
     eslint: "npm:^9.16.0"
     fastify: "npm:^5.12.5"
-    lru-cache: "npm:^11.5.2"
+    lru-cache: "npm:^11.6.0"
     mjml: "npm:^5.4.1"
     neostandard: "npm:^0.13.0"
     prom-client: "npm:^15.1.3"
@@ -2827,10 +2827,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lru-cache@npm:^11.5.2":
-  version: 11.5.2
-  resolution: "lru-cache@npm:11.5.2"
-  checksum: 10c0/ece1ad731f5b655e85d67047d04bfc13823dc77aa61c5454924a9869ba600a0104e39cc33d726021feef812bc347ca34a5608a5eb1972a5dd0870b7ecd42c3f2
+"lru-cache@npm:^11.6.0":
+  version: 11.6.0
+  resolution: "lru-cache@npm:11.6.0"
+  checksum: 10c0/ed8fa3a937130f927be3aca00c58293841bf516dea3fe1e7de11d685941fc9c090dc3345d8e664647af4d4b3c9d095913b7f7eb5ba345068903efb66c940c8a3
   languageName: node
   linkType: hard
 

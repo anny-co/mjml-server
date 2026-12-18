@@ -11,7 +11,7 @@ export default [
   ...neostandard({ semi: true }),
   {
     rules: {
-      "@stylistic/quotes": ["error", "double", { avoidEscape: true, allowTemplateLiterals: true }],
+      "@stylistic/quotes": ["error", "double", { avoidEscape: true, allowTemplateLiterals: "always" }],
       "@stylistic/quote-props": "off"
     }
   }

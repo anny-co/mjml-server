@@ -43,7 +43,7 @@
   "dependencies": {
     "dotenv": "^18.0.10",
     "fastify": "^5.12.5",
-    "lru-cache": "^11.6.0",
+    "lru-cache": "^11.6.3",
     "mjml": "^5.4.1",
     "prom-client": "^15.1.3"
   },
